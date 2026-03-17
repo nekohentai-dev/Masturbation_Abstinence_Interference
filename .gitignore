@@ -1,0 +1,6 @@
+assets/
+.venv/
+Modules/__pycache__/
+
+asset_settings.json
+Modules/.env
